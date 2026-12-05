@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curso de Inversión</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, serio y cercano: un curso para empezar a invertir con criterio
+   IDEA un instrumento de precisión: la web se comporta como una calculadora de interés compuesto
+   PICTURE la curva del capital creciendo frente a lo aportado, viva, con controles debajo
+   COLOUR aluminio #e9eaec, negro, naranja #ff4f00 como aguja; noche #141517
+   TYPE Geist 600 titulares + Geist texto
+   LAYOUT portátil: título arriba a lo ancho, gráfica grande debajo con lectura y controles; móvil: título, gráfica, controles */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#ffffff,#1d1f22);--ink:light-dark(#0d0d0e,#eceef0);--mute:light-dark(#55585e,#9da1a8);--line:light-dark(#c9cbcf,#33363b);--acc:#ff4f00;--acc2:light-dark(#0d0d0e,#eceef0);--fill:light-dark(#d3d5d9,#2a2d31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:18px}
+h3{font-size:19px;line-height:1.25}
+p{margin:0 0 12px;max-width:66ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--panel)}
+.dark{background:#0d0d0e;color:#eceef0}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.logo{font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
+.logo i{width:14px;height:14px;background:var(--acc);border-radius:50%;display:inline-block}
+nav a.l{text-decoration:none;color:var(--mute);font-size:15px}
+nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:8px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none;border:0;font:inherit;font-weight:600;cursor:pointer}
+.btn:hover{background:#e04500}
+.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.hero{display:grid;gap:28px}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.lead{font-size:18px;color:var(--mute)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.inst{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,28px);display:grid;gap:18px}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px 24px}
+.read div{border-left:2px solid var(--line);padding-left:12px}
+.read div:first-child{border-color:var(--acc)}
+.read span{display:block;font-size:14px;color:var(--mute)}
+.read b{font-size:clamp(24px,3.4vw,40px);font-weight:600;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.read div:first-child b{color:var(--acc)}
+.fig{position:relative;min-height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Geist,system-ui,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+.ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-size:14px;color:var(--mute)}
+.ctl output{color:var(--ink);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:44px;-webkit-appearance:none;appearance:none;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--line);border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:var(--line);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--acc);margin-top:-9px;border:3px solid var(--panel)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--acc);border:3px solid var(--panel)}
+.note{font-size:13px;color:var(--mute);margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+.alt .card{background:var(--bg)}
+.card p{color:var(--mute);margin:8px 0 0}
+.mods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:8px}
+.mod{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:12px;padding:18px 0;border-top:1px solid var(--line)}
+.mod .n{font-size:28px;font-weight:600;color:var(--acc);line-height:1}
+.mod p{color:var(--mute);margin:6px 0 0;font-size:15px}
+.tag{font-size:13px;font-weight:600;color:var(--acc);margin-left:6px;white-space:nowrap}
+.mod p.del{color:var(--ink);font-weight:500}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.facts li span{color:var(--mute)}
+.facts li b{font-weight:600;text-align:right}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:900px}
+.plan{display:grid;gap:10px;align-content:start}
+.plan.on{border:2px solid var(--acc)}
+.price{font-size:44px;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.price small{font-size:16px;color:var(--mute);font-weight:400}
+.plan ul{margin:0;padding-left:18px;color:var(--mute)}
+.plan li{margin:4px 0}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;font-size:17px;list-style:none;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:24px;color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute)}
+.cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.cta p{color:#b5b9bf}
+form{display:flex;gap:10px;flex-wrap:wrap}
+form input{flex:1 1 220px;min-height:48px;font:inherit;font-size:16px;padding:0 14px;border-radius:8px;border:1px solid #3a3d42;background:#1d1f22;color:#eceef0}
+#ok{color:#ffb38f;font-size:15px;margin-top:10px;min-height:1.5em}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px}
+footer p{max-width:80ch}
+@media(max-width:900px){.hero .top,.split,.cta{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.mods,.plans{grid-template-columns:minmax(0,1fr)}nav a.l{display:none}}
+@media(max-width:600px){.ctl{grid-template-columns:minmax(0,1fr);gap:4px}.fig{min-height:240px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.guides{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.guide{display:grid;gap:8px;text-decoration:none}
+.guide .t{font-size:13px;color:var(--mute)}
+.guide:hover h3{color:var(--acc)}
+.inc{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.inc li{padding-left:28px;position:relative}
+.inc li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;background:var(--acc)}
+.buy{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.guar{display:flex;gap:14px;align-items:flex-start;margin-top:14px;padding:16px;border:1px dashed var(--line);border-radius:10px}
+.guar b{display:block}
+@media(max-width:900px){.guides,.buy{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#inicio"><i></i>Curso de Inversión</a>
+  <a class="l" href="#curso">El curso</a>
+  <a class="l" href="#guias">Guías gratis</a>
+  <a class="l" href="#plantilla">Plantilla gratis</a>
+  <a class="l" href="#faq">Preguntas</a>
+  <a class="btn" href="#pro">Versión Pro</a>
+</div></nav>
+
+<header class="band" id="inicio"><div class="wrap hero">
+  <div class="top">
+    <h1>Aprende a invertir desde cero, explicado para España</h1>
+    <div>
+      <p class="lead">Seis módulos cortos y un Excel conectado para pasar de no saber nada a tener tu dinero ordenado y tus primeras inversiones en marcha.</p>
+      <p class="note">Formación, no asesoramiento: te enseñamos a decidir, no te decimos qué comprar.</p>
+      <div class="ctas"><a class="btn" href="#pro">Comprar la versión Pro</a><a class="btn ghost" href="#plantilla">Empieza gratis</a></div>
+    </div>
+  </div>
+
+  <section class="inst" aria-label="Calculadora de interés compuesto">
+    <div class="read">
+      <div><span>Capital final estimado</span><b id="rFin">0 €</b></div>
+      <div><span>Lo que aportas</span><b id="rApo">0 €</b></div>
+      <div><span>Lo que genera el interés compuesto</span><b id="rInt">0 €</b></div>
+    </div>
+    <div class="fig"><svg id="chart" role="img" aria-label="Gráfica del capital acumulado frente a lo aportado"></svg></div>
+    <div class="ctl">
+      <div><label for="cM">Aportación mensual <output id="oM"></output></label><input id="cM" type="range" min="25" max="1000" step="25" value="100"></div>
+      <div><label for="cY">Años invirtiendo <output id="oY"></output></label><input id="cY" type="range" min="1" max="40" step="1" value="30"></div>
+      <div><label for="cR">Rentabilidad anual supuesta <output id="oR"></output></label><input id="cR" type="range" min="0" max="10" step="0.5" value="6"></div>
+    </div>
+    <p class="note">Ejemplo ilustrativo con capitalización mensual, sin comisiones, impuestos ni inflación. Rentabilidades pasadas no garantizan rentabilidades futuras.</p>
+  </section>
+</div></header>
+
+<section class="band alt" id="para-quien"><div class="wrap">
+  <h2>Para quién es</h2>
+  <div class="grid3">
+    <div class="card"><h3>Nunca te enseñaron a invertir</h3><p>Da igual que tengas 20 o 45 años: tienes ahorros o una nómina y nadie te explicó qué hacer con ellos.</p></div>
+    <div class="card"><h3>Todo lo que encuentras es americano</h3><p>Aquí hablamos de IRPF, traspasos entre fondos, brokers que operan en España y la declaración de la renta.</p></div>
+    <div class="card"><h3>Quieres un orden, no 200 vídeos sueltos</h3><p>Un camino paso a paso, en el orden correcto, con herramientas listas para usar.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="curso"><div class="wrap">
+  <h2>Qué aprendes</h2>
+  <p class="lead">Seis módulos cortos, a tu ritmo. El primero es gratis; el resto forma parte de la versión Pro.</p>
+  <div class="mods" id="mods"></div>
+</div></section>
+
+<section class="band alt" id="pro"><div class="wrap buy">
+  <div class="card plan on">
+    <h3>Versión Pro</h3>
+    <div class="price">35 € <small>pago único</small></div>
+    <ul><li>Los 6 módulos completos</li><li>Excel conectado: presupuesto, colchón, deudas e inversiones</li><li>Secciones de brokers, herramientas y fiscalidad en España</li><li>Acceso para siempre</li></ul>
+    <a class="btn" href="https://payhip.com/b/4qrL9" target="_blank" rel="noopener" id="buyBtn">Comprar con Apple Pay o tarjeta</a>
+    <p class="note">Precio provisional. ¿Tienes un código de regalo? Escríbelo al pagar y te sale gratis.</p>
+  </div>
+  <div>
+    <h2>Gratis para empezar, Pro para llegar hasta el final</h2>
+    <p>La versión gratis te da el módulo 1 y la plantilla de presupuesto. La versión Pro te lleva hasta tener tu plan de inversión montado, con todo adaptado a España.</p>
+    <ul class="inc">
+      <li>Gratis: módulo 1 y plantilla de presupuesto</li>
+      <li>Pro: módulos 2 a 6, Excel completo y secciones de consulta</li>
+      <li>Pago seguro con Apple Pay, Google Pay o tarjeta</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="guias"><div class="wrap">
+  <h2>Guías gratis</h2>
+  <p class="lead">Empieza por aquí sin pagar nada.</p>
+  <div class="guides" id="guidesList"></div>
+</div></section>
+
+<section class="band dark" id="plantilla"><div class="wrap cta">
+  <div>
+    <h2>Empieza gratis</h2>
+    <p>Lee el módulo 1 y descarga la plantilla de presupuesto, sin pagar nada. Si te gusta, la versión Pro te lleva hasta el final.</p>
+  </div>
+  <div>
+    <a class="btn" href="#plantilla" id="dl">Leer el módulo 1 gratis</a>
+    <p id="ok" role="status"></p>
+  </div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap split">
+  <h2>Preguntas frecuentes</h2>
+  <div>
+    <details><summary>¿Necesito saber algo antes?</summary><p>No. Empezamos por qué es invertir y cómo funciona el interés compuesto.</p></details>
+    <details><summary>¿Cuánto dinero necesito para empezar?</summary><p>Muy poco. Hoy se puede invertir en fondos indexados desde cantidades pequeñas. En el curso ves primero cuánto tener como colchón de emergencia.</p></details>
+    <details><summary>¿Es un curso en vídeo?</summary><p>Es un curso escrito, con ejemplos, ejercicios y el Excel. Incluye vídeos recomendados como material extra.</p></details>
+    <details><summary>¿Me vais a decir en qué invertir?</summary><p>No. El curso es formativo: te enseña a entender y comparar productos para que decidas tú. No es asesoramiento financiero personalizado.</p></details>
+    <details><summary>¿Hay trading o criptomonedas?</summary><p>No. El curso trata de inversión a largo plazo y finanzas personales.</p></details>
+    <details><summary>¿Qué es gratis y qué es Pro?</summary><p>El módulo 1 y la plantilla de presupuesto son gratis. Los módulos 2 a 6, el Excel completo y las secciones de consulta son de la versión Pro, con un único pago.</p></details>
+    <details><summary>¿Cómo accedo después de pagar?</summary><p>Al pagar recibes un correo con el enlace a todo el contenido Pro. Puedes volver a entrar cuando quieras.</p></details>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p>El contenido de este curso es exclusivamente formativo y no constituye asesoramiento financiero ni una recomendación personalizada de inversión. Invertir conlleva riesgos, incluida la posible pérdida del capital invertido.</p>
+  <p>© 2026 Curso de Inversión<br>Pagos gestionados de forma segura por la plataforma de venta.</p>
+</div></footer>
+
+<script>
+{
+const mods=[
+ ["Fundamentos","Qué es invertir, interés compuesto, riesgo y rentabilidad."],
+ ["Antes de invertir","Presupuesto, colchón de emergencia y cómo salir de las deudas."],
+ ["Productos","Fondos indexados, ETF, acciones, cuentas remuneradas y planes de pensiones."],
+ ["Brokers y bancos en España","Cómo compararlos y en qué fijarte antes de abrir una cuenta."],
+ ["Fiscalidad","IRPF del ahorro, traspasos entre fondos y la declaración de la renta."],
+ ["Tu plan","El primer mes paso a paso y tu Excel conectado."]
+];
+const guides=[
+ ["Cómo empezar a invertir con 100 €","5 min de lectura"],
+ ["Fondo indexado o ETF: diferencias para invertir desde España","6 min de lectura"],
+ ["Qué es el colchón de emergencia y cuánto necesitas","4 min de lectura"]
+];
+document.getElementById('guidesList').innerHTML=guides.map(g=>`<a class="card guide" href="#guias"><span class="t">${g[1]}</span><h3>${g[0]}</h3><p>Leer la guía</p></a>`).join('');
+document.getElementById('mods').innerHTML=mods.map((m,i)=>`<div class="mod"><div class="n">${i+1}</div><div><h3>${m[0]} <small class="tag">${i?'Pro':'Gratis'}</small></h3><p>${m[1]}</p></div></div>`).join('');
+
+const $=id=>document.getElementById(id);
+const eur=v=>new Intl.NumberFormat('es-ES',{maximumFractionDigits:0}).format(Math.round(v))+' €';
+const short=v=>v>=1e6?(v/1e6).toLocaleString('es-ES',{maximumFractionDigits:1})+' M€':v>=1e3?Math.round(v/1e3).toLocaleString('es-ES')+' k€':Math.round(v)+' €';
+const s=$('chart');
+
+function series(){
+  const m=+$('cM').value,y=+$('cY').value,r=+$('cR').value/100/12;
+  const pts=[{t:0,v:0,a:0}];let v=0,a=0;
+  for(let k=1;k<=y*12;k++){v=v*(1+r)+m;a+=m;if(k%12===0)pts.push({t:k/12,v,a});}
+  return {pts,m,y,r};
+}
+function nice(max){const p=10**Math.floor(Math.log10(max||1));const f=max/p;return (f<=1?1:f<=2?2:f<=5?5:10)*p;}
+
+function draw(){
+  const {pts,m,y}=series();
+  $('oM').textContent=eur(m);$('oY').textContent=y+(y===1?' año':' años');$('oR').textContent=(+$('cR').value).toLocaleString('es-ES')+' %';
+  const last=pts[pts.length-1];
+  $('rFin').textContent=eur(last.v);$('rApo').textContent=eur(last.a);$('rInt').textContent=eur(last.v-last.a);
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const narrow=W<520,L=narrow?44:60,R=narrow?12:24,T=16,B=30;
+  const top=nice(last.v*1.08),X=t=>L+(t/y)*(W-L-R),Y=v=>T+(1-v/top)*(H-T-B);
+  const steps=4;let g='';
+  for(let i=0;i<=steps;i++){const v=top*i/steps,yy=Y(v);g+=`<line x1="${L}" x2="${W-R}" y1="${yy}" y2="${yy}" stroke="var(--line)" stroke-width="1"/><text x="${L-8}" y="${yy+4}" text-anchor="end">${short(v)}</text>`;}
+  const every=y<=10?1:y<=20?(narrow?5:2):(narrow?10:5);
+  for(const p of pts){if(p.t%every===0||p.t===y&&!narrow)g+=`<text x="${X(p.t)}" y="${H-8}" text-anchor="middle">${p.t}</text>`;}
+  const line=k=>pts.map((p,i)=>(i?'L':'M')+X(p.t).toFixed(1)+' '+Y(p[k]).toFixed(1)).join('');
+  const area=k=>line(k)+`L${X(y)} ${Y(0)}L${X(0)} ${Y(0)}Z`;
+  const lx=X(y),ly=Y(last.v),la=Y(last.a);
+  s.innerHTML=g+
+   `<path d="${area('v')}" fill="var(--acc)" opacity=".16"/>`+
+   `<path d="${area('a')}" fill="var(--fill)"/>`+
+   `<path d="${line('a')}" fill="none" stroke="var(--acc2)" stroke-width="1.5"/>`+
+   `<path d="${line('v')}" fill="none" stroke="var(--acc)" stroke-width="3" stroke-linejoin="round"/>`+
+   `<circle cx="${lx}" cy="${ly}" r="5" fill="var(--acc)"/>`+
+   `<text x="${X(0)+10}" y="${T+16}" style="fill:var(--ink)">Años →</text>`+
+   `<text x="${lx-10}" y="${ly-12}" text-anchor="end" style="fill:var(--acc);font-weight:600">Capital ${short(last.v)}</text>`+
+   (la-ly>36?`<text x="${lx-10}" y="${la-10}" text-anchor="end" style="fill:var(--ink)">Aportado ${short(last.a)}</text>`:'');
+}
+['cM','cY','cR'].forEach(id=>$(id).addEventListener('input',draw));
+const ro=new ResizeObserver(draw);ro.observe(s);
+draw();
+
+$('dl').addEventListener('click',e=>{e.preventDefault();$('ok').textContent='Vista previa: aquí se abrirá el módulo 1 cuando esté escrito.';});
+}
+</script>
+</body>
+</html>
