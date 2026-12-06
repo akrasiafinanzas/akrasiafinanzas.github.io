@@ -117,6 +117,26 @@ footer{position:fixed;left:0;right:0;bottom:0;z-index:5;pointer-events:none}
 body.home .foot{display:none}
 .mail{display:inline-block;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(24px,4vw,40px);color:var(--gold);border-bottom:1px solid rgba(217,185,110,.4);overflow-wrap:anywhere}
 .mail:hover{border-color:var(--gold)}
+.calc{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:start}
+.ctl{display:grid;gap:6px;padding:26px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.ctl label{display:flex;justify-content:space-between;gap:8px;font-size:15px;color:var(--mute);margin-top:10px}
+.ctl output{color:var(--ink);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:40px;-webkit-appearance:none;appearance:none;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--line);border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:var(--line);border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--gold);margin-top:-9px;border:4px solid var(--card)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--gold);border:4px solid var(--card)}
+input[type=range]:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.res{display:grid;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.nums span{display:block;font-size:14px;color:var(--mute)}
+.nums b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(32px,4.4vw,52px);line-height:1.1;color:var(--gold);white-space:nowrap}
+.nums b.dim{color:var(--blue)}
+.lost{font-size:17px;color:var(--ink)}
+.fig{position:relative;min-height:280px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 .toast{min-height:1.4em;font-size:14px;color:var(--blue);margin-top:18px}
 @media(max-width:860px){.times{grid-template-columns:minmax(0,1fr)}.time{min-height:0}.prow{grid-template-columns:minmax(0,1fr);gap:36px}}
 @media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}.collage{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr}.collage div:nth-child(1){grid-row:auto}.hero{padding-block:110px 120px}footer{position:static}.foot{text-align:left;padding-top:20px}.view{padding-bottom:40px}.brand{font-size:19px}}
@@ -199,10 +219,36 @@ body.home .foot{display:none}
   <div class="tiles">
     <a class="tile" href="#empieza"><span class="tag">Disponible</span><h3>Por qué empezar hoy</h3><p>Cinco ideas sobre el valor del tiempo.</p></a>
     <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Qué es invertir</h3><p>Explicado en sencillo, sin jerga.</p></button>
-    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Calcula tu futuro</h3><p>Mira cuánto puede crecer tu dinero con el tiempo.</p></button>
+    <a class="tile" href="#calcula"><span class="tag">Disponible</span><h3>Calcula tu futuro</h3><p>Mira cuánto puede crecer tu dinero con el tiempo.</p></a>
     <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Mitos sobre invertir</h3><p>Lo que te han contado y no es verdad.</p></button>
   </div>
   <p class="toast" id="toast" role="status"></p>
+</div></section>
+
+<section class="view" id="calcula" aria-label="Calcula tu futuro"><div class="wrap">
+  <a class="back" href="#gratis">← Volver</a>
+  <div class="head" style="margin-bottom:32px">
+    <h2>El poder del tiempo</h2>
+    <p>Mueve los controles y mira lo que cuesta esperar.</p>
+  </div>
+  <div class="calc">
+    <div class="ctl">
+      <label for="cM">Aportación al mes <output id="oM"></output></label><input id="cM" type="range" min="25" max="1000" step="25" value="100">
+      <label for="cA">Tu edad <output id="oA"></output></label><input id="cA" type="range" min="16" max="60" step="1" value="25">
+      <label for="cE">Hasta los <output id="oE"></output></label><input id="cE" type="range" min="40" max="75" step="1" value="65">
+      <label for="cR">Rentabilidad anual <output id="oR"></output></label><input id="cR" type="range" min="2" max="10" step="0.5" value="8">
+    </div>
+    <div class="res">
+      <div class="nums">
+        <div><span>Si empiezas hoy</span><b id="rHoy"></b></div>
+        <div><span>Si esperas 10 años</span><b id="rTarde" class="dim"></b></div>
+      </div>
+      <p class="lost" id="rLost"></p>
+      <div class="fig"><svg id="chart" role="img" aria-label="Crecimiento del dinero si empiezas hoy frente a esperar 10 años"></svg></div>
+      <p class="note" id="rApo"></p>
+    </div>
+  </div>
+  <p class="fine">Ejemplo con capitalización mensual, sin comisiones, impuestos ni inflación. El 8 % se acerca a la media histórica aproximada de los grandes índices; no está garantizado. Contenido formativo, no asesoramiento financiero.</p>
 </div></section>
 
 <section class="view" id="pro" aria-label="Versión Pro"><div class="wrap prow">
@@ -246,11 +292,10 @@ body.home .foot{display:none}
 <script>
 {
 const quotes=[
- ["Alguien está sentado a la sombra hoy porque alguien plantó un árbol hace mucho tiempo.","Warren Buffett"],
- ["No busques la aguja en el pajar. Compra el pajar.","John C. Bogle"],
- ["La primera regla del interés compuesto: nunca lo interrumpas innecesariamente.","Charlie Munger"],
- ["Una inversión en conocimiento paga el mejor interés.","Atribuida a Benjamin Franklin"],
- ["El mercado de valores es un mecanismo para transferir dinero del impaciente al paciente.","Atribuida a Warren Buffett"]
+ ["El mercado de valores es un mecanismo para transferir dinero del impaciente al paciente.","Atribuida a Warren Buffett"],
+ ["El riesgo viene de no saber lo que estás haciendo.","Warren Buffett"],
+ ["El tiempo es tu amigo; el impulso es tu enemigo.","John C. Bogle"],
+ ["El principal problema del inversor, e incluso su peor enemigo, probablemente sea él mismo.","Benjamin Graham"]
 ];
 const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const q=i=>`«${esc(quotes[i][0])}»<cite>${esc(quotes[i][1])}</cite>`;
@@ -268,7 +313,7 @@ function show(){
   if(!el||!el.classList.contains('view'))id='inicio';
   views.forEach(v=>v.classList.toggle('on',v.id===id));
   document.body.classList.toggle('home',id==='inicio');
-  const sect=id==='empieza'?'gratis':id;
+  const sect=(id==='empieza'||id==='calcula')?'gratis':id;
   links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sect));
   menu.open=false;
   window.scrollTo(0,0);
@@ -277,6 +322,33 @@ menu.addEventListener('toggle',()=>{if(menu.open){qi=(qi+1)%quotes.length;menuQu
 document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false;});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu.open=false;});
 document.querySelectorAll('[data-soon]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('toast').textContent='Esta sección llega muy pronto.';}));
+const $=id=>document.getElementById(id);
+const eur=v=>new Intl.NumberFormat('es-ES',{maximumFractionDigits:0}).format(Math.round(v))+' €';
+const sh=v=>v>=1e6?(v/1e6).toLocaleString('es-ES',{maximumFractionDigits:1})+' M€':v>=1e3?Math.round(v/1e3).toLocaleString('es-ES')+' k€':Math.round(v)+' €';
+const svg=$('chart');
+function series(m,r,years,delay){const pts=[];let v=0;for(let y=0;y<=years;y++){pts.push(v);if(y<years){for(let k=0;k<12;k++){if(y>=delay)v=v*(1+r/12)+m;else v=v;}}}return pts;}
+function calc(){
+  const m=+$('cM').value,age=+$('cA').value,r=+$('cR').value/100;
+  if(+$('cE').value<age+11)$('cE').value=age+11;
+  const end=+$('cE').value,years=end-age;
+  $('oM').textContent=eur(m);$('oA').textContent=age+' años';$('oE').textContent=end+' años';$('oR').textContent=(+$('cR').value).toLocaleString('es-ES')+' %';
+  const a=series(m,r,years,0),b=series(m,r,years,10);
+  const fa=a[years],fb=b[years];
+  $('rHoy').textContent=eur(fa);$('rTarde').textContent=eur(fb);
+  $('rLost').textContent='Esperar 10 años te costaría unos '+eur(fa-fb)+', aunque solo dejarías de aportar '+eur(m*120)+'.';
+  $('rApo').textContent='Empezando hoy aportas '+eur(m*12*years)+' en total.';
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const L=W<520?46:58,R=14,T=14,B=28,top=fa*1.05||1;
+  const X=i=>L+i/years*(W-L-R),Y=v=>T+(1-v/top)*(H-T-B);
+  let g='';for(let i=0;i<=4;i++){const v=top*i/4,y=Y(v);g+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#1f3459"/><text x="${L-8}" y="${y+4}" text-anchor="end">${sh(v)}</text>`;}
+  const step=years>30?10:5;for(let i=0;i<=years;i+=step)g+=`<text x="${X(i)}" y="${H-6}" text-anchor="middle">${age+i}</text>`;
+  const path=p=>p.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+  const area=p=>path(p)+`L${X(years)} ${Y(0)}L${X(0)} ${Y(0)}Z`;
+  svg.innerHTML=g+`<path d="${area(a)}" fill="#d9b96e" opacity=".14"/><path d="${path(b)}" fill="none" stroke="#7aa7ff" stroke-width="2.5" stroke-dasharray="6 5"/><path d="${path(a)}" fill="none" stroke="#d9b96e" stroke-width="3"/><circle cx="${X(years)}" cy="${Y(fa)}" r="5" fill="#d9b96e"/>`;
+}
+['cM','cA','cE','cR'].forEach(id=>$(id).addEventListener('input',calc));
+const ro=new ResizeObserver(calc);ro.observe(svg);
+calc();
 window.addEventListener('hashchange',show);
 show();
 }
