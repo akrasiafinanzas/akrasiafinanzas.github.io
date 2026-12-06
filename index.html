@@ -81,6 +81,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .time .n small{font-size:22px;color:var(--mute);margin-left:6px}
 .tag{justify-self:start;font-size:12px;font-weight:600;letter-spacing:.04em;padding:5px 12px;border-radius:999px;background:rgba(122,167,255,.14);color:var(--blue)}
 .tag.pro{background:rgba(217,185,110,.14);color:var(--gold)}
+.tag.rec{background:var(--gold);color:#071225}
+.time.rec{border-color:rgba(217,185,110,.6)}
 .tag.soon{background:none;border:1px solid var(--line);color:var(--mute);font-weight:500}
 .time p,.tile p{color:var(--mute);font-size:16px}
 .read{max-width:720px}
@@ -113,6 +115,8 @@ details.q p{padding-bottom:24px;color:var(--mute)}
 footer{position:fixed;left:0;right:0;bottom:0;z-index:5;pointer-events:none}
 .foot{max-width:1080px;margin:0 auto;padding:0 max(6vw,20px) 14px;font-size:12px;color:rgba(147,163,191,.8);text-align:right}
 body.home .foot{display:none}
+.mail{display:inline-block;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(24px,4vw,40px);color:var(--gold);border-bottom:1px solid rgba(217,185,110,.4);overflow-wrap:anywhere}
+.mail:hover{border-color:var(--gold)}
 .toast{min-height:1.4em;font-size:14px;color:var(--blue);margin-top:18px}
 @media(max-width:860px){.times{grid-template-columns:minmax(0,1fr)}.time{min-height:0}.prow{grid-template-columns:minmax(0,1fr);gap:36px}}
 @media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}.collage{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr}.collage div:nth-child(1){grid-row:auto}.hero{padding-block:110px 120px}footer{position:static}.foot{text-align:left;padding-top:20px}.view{padding-bottom:40px}.brand{font-size:19px}}
@@ -128,9 +132,10 @@ body.home .foot{display:none}
     <nav class="panel" id="nav">
       <a href="#inicio">Inicio</a>
       <a href="#aprende">Aprende a invertir</a>
-      <a href="#gratis">Gratis</a>
+      <a href="#gratis">Gratis: por qué empezar hoy</a>
       <a href="#pro" class="pro">Versión Pro</a>
       <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
       <blockquote id="menuQuote"></blockquote>
     </nav>
   </details>
@@ -152,10 +157,10 @@ body.home .foot{display:none}
     <p>Invertir es para cualquiera. Empezar hoy con poco puede llevarte más lejos de lo que imaginas.</p>
     <div class="stat">
       <div><b>100 € al mes</b><span>durante 30 años</span></div>
-      <div><b>≈ 100.000 €</b><span>habiendo puesto 36.000 €*</span></div>
+      <div><b>≈ 149.000 €</b><span>habiendo puesto 36.000 €*</span></div>
     </div>
-    <div class="btns"><a class="btn" href="#cinco">Aprende en 5 minutos</a><a class="btn ghost" href="#pro">Versión Pro</a></div>
-    <p class="note">*Ejemplo con un 6 % anual supuesto. No es una rentabilidad garantizada.</p>
+    <div class="btns"><a class="btn" href="#aprende">Aprende a invertir</a><a class="btn ghost" href="#gratis">Por qué empezar hoy</a></div>
+    <p class="note">*Con un 8 % anual, cerca de la media histórica aproximada de los grandes índices. No está garantizado.</p>
   </div>
   <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
 </section>
@@ -163,40 +168,39 @@ body.home .foot{display:none}
 <section class="view" id="aprende" aria-label="Aprende a invertir"><div class="wrap">
   <div class="head">
     <h2>¿Cuánto tiempo tienes?</h2>
-    <p>Elige tu camino: un vistazo rápido o el curso entero.</p>
+    <p>Con 15 minutos basta para aprender a invertir y empezar. Si quieres más, tienes 2 y 6 horas.</p>
   </div>
   <div class="times">
-    <a class="time" href="#cinco"><span class="tag">Gratis</span><div class="n">5<small>min</small></div><p>Las ideas clave para entender por qué y cómo empezar.</p></a>
-    <a class="time" href="#pro"><span class="tag pro">Pro</span><div class="n">1<small>hora</small></div><p>Lo esencial de cada módulo para montar tu primera cartera.</p></a>
-    <a class="time" href="#pro"><span class="tag pro">Pro</span><div class="n">3<small>horas</small></div><p>El curso completo, con fiscalidad, brokers y tu plan en Excel.</p></a>
+    <a class="time" href="#pro"><span class="tag pro">Pro</span><div class="n">15<small>min</small></div><p>Lo justo para aprender a invertir y empezar hoy mismo. Suficiente para dar el paso.</p></a>
+    <a class="time rec" href="#pro"><span class="tag rec">Recomendado</span><div class="n">2<small>horas</small></div><p>Lo esencial de cada módulo para montar tu primera cartera con criterio.</p></a>
+    <a class="time" href="#pro"><span class="tag pro">Pro</span><div class="n">6<small>horas</small></div><p>El curso completo, con fiscalidad, brokers y tu plan en Excel.</p></a>
   </div>
 </div></section>
 
-<section class="view" id="cinco" aria-label="Aprende a invertir en 5 minutos"><div class="wrap read">
-  <a class="back" href="#aprende">← Volver</a>
-  <h2>Aprende a invertir en 5 minutos</h2>
+<section class="view" id="empieza" aria-label="Por qué empezar hoy"><div class="wrap read">
+  <a class="back" href="#gratis">← Volver</a>
+  <h2>Por qué empezar hoy y no mañana</h2>
   <ol>
-    <li><div><h3>El dinero parado pierde valor</h3><p>Con la inflación, lo que hoy compras con 100 € mañana cuesta más. Invertir es la forma de que tu dinero trabaje en lugar de encogerse.</p></div></li>
-    <li><div><h3>El tiempo hace el trabajo duro</h3><p>Con el interés compuesto, tus ganancias generan nuevas ganancias. Cuanto antes empiezas, menos tienes que aportar para llegar al mismo sitio.</p></div></li>
-    <li><div><h3>Primero, un colchón</h3><p>Antes de invertir, guarda de 3 a 6 meses de gastos para imprevistos y quítate las deudas caras, como tarjetas o préstamos al consumo.</p></div></li>
-    <li><div><h3>No pongas los huevos en la misma cesta</h3><p>Un fondo indexado o un ETF compra de golpe cientos o miles de empresas. Así repartes el riesgo y pagas comisiones bajas.</p></div></li>
-    <li><div><h3>Constancia antes que acierto</h3><p>Aportar una cantidad fija cada mes y no tocarla en las caídas suele funcionar mejor que intentar adivinar cuándo entrar o salir.</p></div></li>
-    <li><div><h3>En España, ojo a Hacienda</h3><p>Las ganancias tributan cuando vendes. Entre fondos de inversión puedes hacer traspasos sin pagar impuestos en ese momento.</p></div></li>
+    <li><div><h3>El tiempo vale más que el dinero</h3><p>Cuando inviertes, tus ganancias generan nuevas ganancias. Ese efecto, el interés compuesto, necesita años para notarse. Por eso cada año cuenta.</p></div></li>
+    <li><div><h3>Diez años de diferencia</h3><p>100 € al mes desde los 25 hasta los 65 años pueden convertirse en unos 349.000 €. Si empiezas a los 35, en unos 149.000 €. Mismo esfuerzo mensual, menos de la mitad del resultado.*</p></div></li>
+    <li><div><h3>No hace falta mucho</h3><p>Invertir no es solo para quien tiene mucho dinero. Se puede empezar con poco y subir la cantidad con el tiempo. Lo importante es empezar.</p></div></li>
+    <li><div><h3>No invertir también tiene un coste</h3><p>Con la inflación, el dinero parado compra cada año un poco menos. Esperar no es neutral.</p></div></li>
+    <li><div><h3>Empezar es más sencillo de lo que parece</h3><p>Un colchón para imprevistos, un fondo que reparta tu dinero entre muchas empresas y una aportación automática cada mes. Ese es el camino.</p></div></li>
   </ol>
-  <div class="btns" style="margin-top:44px"><a class="btn" href="#pro">Quiero el curso completo</a></div>
-  <p class="fine">Contenido formativo. No es asesoramiento financiero ni una recomendación de compra. Invertir conlleva riesgos, incluida la pérdida del capital.</p>
+  <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende a invertir en 15 minutos</a></div>
+  <p class="fine">*Ejemplo con un 8 % anual, cerca de la media histórica aproximada de los grandes índices; no está garantizado. Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital.</p>
 </div></section>
 
 <section class="view" id="gratis" aria-label="Gratis"><div class="wrap">
   <div class="head">
     <h2>Gratis</h2>
-    <p>Todo lo que puedes aprender sin pagar nada. Cada mes, más.</p>
+    <p>Las ideas que te harán querer empezar. Cada mes, más.</p>
   </div>
   <div class="tiles">
-    <a class="tile" href="#cinco"><span class="tag">Disponible</span><h3>Aprende en 5 minutos</h3><p>Las seis ideas que todo el mundo debería saber.</p></a>
-    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Módulo 1: Fundamentos</h3><p>Qué es invertir, riesgo y rentabilidad.</p></button>
-    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Plantilla de presupuesto</h3><p>Descubre cuánto puedes invertir cada mes.</p></button>
-    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Guías rápidas</h3><p>Respuestas cortas a las dudas de siempre.</p></button>
+    <a class="tile" href="#empieza"><span class="tag">Disponible</span><h3>Por qué empezar hoy</h3><p>Cinco ideas sobre el valor del tiempo.</p></a>
+    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Qué es invertir</h3><p>Explicado en sencillo, sin jerga.</p></button>
+    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Calcula tu futuro</h3><p>Mira cuánto puede crecer tu dinero con el tiempo.</p></button>
+    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Mitos sobre invertir</h3><p>Lo que te han contado y no es verdad.</p></button>
   </div>
   <p class="toast" id="toast" role="status"></p>
 </div></section>
@@ -206,7 +210,7 @@ body.home .foot{display:none}
     <h3>Versión Pro</h3>
     <div class="price">35 €<small>pago único</small></div>
     <ul class="list">
-      <li>Aprende en 1 hora y en 3 horas</li>
+      <li>Aprende a invertir en 15 minutos, 2 horas o 6 horas</li>
       <li>Los seis módulos completos</li>
       <li>Excel conectado para tu plan</li>
       <li>Brokers, herramientas y fiscalidad en España</li>
@@ -215,7 +219,7 @@ body.home .foot{display:none}
     <div><a class="btn" href="https://payhip.com/b/4qrL9" target="_blank" rel="noopener">Comprar con Apple Pay o tarjeta</a></div>
     <p class="note">¿Tienes un código de regalo? Escríbelo al pagar.</p>
   </div>
-  <blockquote class="bigq" id="proQuote"></blockquote>
+  <div class="head" style="margin:0"><h2>Aprende a invertir de verdad.</h2><p>Con 15 minutos ya sabes lo suficiente para empezar. El resto, a tu ritmo.</p></div>
 </div></section>
 
 <section class="view" id="preguntas" aria-label="Preguntas"><div class="wrap">
@@ -224,6 +228,15 @@ body.home .foot{display:none}
   <details class="q"><summary>¿Necesito saber algo antes?</summary><p>No. Empezamos desde cero.</p></details>
   <details class="q"><summary>¿Me diréis en qué invertir?</summary><p>No. Es formación: aprendes a entender y comparar para decidir tú.</p></details>
   <details class="q"><summary>¿Cómo accedo a la versión Pro?</summary><p>Al pagar recibes un correo con el acceso.</p></details>
+  <p class="note" style="margin-top:28px;max-width:720px">Iremos añadiendo aquí las preguntas que nos haga la comunidad: si tienes una duda, seguro que alguien más la tiene. Escríbenos desde <a href="#contacto" style="color:var(--gold)">Contacto</a>.</p>
+</div></section>
+
+<section class="view" id="contacto" aria-label="Contacto"><div class="wrap">
+  <div class="head">
+    <h2>Contacto</h2>
+    <p>¿Dudas, ideas o quieres regalar el curso? Escríbenos.</p>
+  </div>
+  <a class="mail" href="mailto:travgelbusiness@gmail.com">travgelbusiness@gmail.com</a>
 </div></section>
 
 </main>
@@ -244,7 +257,6 @@ const q=i=>`«${esc(quotes[i][0])}»<cite>${esc(quotes[i][1])}</cite>`;
 let qi=Math.floor(Math.random()*quotes.length);
 const menuQuote=document.getElementById('menuQuote');
 menuQuote.innerHTML=q(qi);
-document.getElementById('proQuote').innerHTML=q(0);
 const line=quotes.map(x=>`<span>«${esc(x[0])}» · ${esc(x[1])}</span>`).join('');
 document.getElementById('tick').innerHTML=line+line;
 const views=[...document.querySelectorAll('.view')];
@@ -256,7 +268,7 @@ function show(){
   if(!el||!el.classList.contains('view'))id='inicio';
   views.forEach(v=>v.classList.toggle('on',v.id===id));
   document.body.classList.toggle('home',id==='inicio');
-  const sect=id==='cinco'?'aprende':id;
+  const sect=id==='empieza'?'gratis':id;
   links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sect));
   menu.open=false;
   window.scrollTo(0,0);
