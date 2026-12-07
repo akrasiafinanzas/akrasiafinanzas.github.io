@@ -21,7 +21,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Manrope,syste
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
 h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(44px,8vw,96px)}
+h1{font-size:clamp(40px,6.2vw,78px)}
 h2{font-size:clamp(36px,5.5vw,60px)}
 h3{font-size:26px}
 p{margin:0}
@@ -47,7 +47,7 @@ details.menu[open] summary{border-color:var(--gold)}
 .view.on{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 #inicio{position:relative;padding:0;overflow:hidden}
-#inicio.on{display:grid}
+#inicio.on{display:grid;min-height:100svh}
 .collage{position:absolute;inset:0;display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;background:var(--bg)}
 .collage div{background-size:cover;background-position:center;filter:grayscale(1) contrast(1.1);opacity:.55;transform:scale(1.04);animation:drift 30s ease-in-out infinite alternate}
 .collage div:nth-child(1){grid-row:span 2}
@@ -55,11 +55,11 @@ details.menu[open] summary{border-color:var(--gold)}
 @keyframes drift{to{transform:scale(1.12)}}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,18,37,.55) 0%,rgba(7,18,37,.72) 55%,var(--bg) 100%),linear-gradient(90deg,rgba(7,18,37,.92) 0%,rgba(7,18,37,.35) 70%)}
 .shade::after{content:"";position:absolute;inset:0;background:#0b2a66;mix-blend-mode:color;opacity:.85}
-.hero{position:relative;z-index:1;align-self:center;padding-block:120px 140px;display:grid;gap:30px}
+.hero{position:relative;z-index:1;align-self:center;padding-block:96px 76px;display:grid;gap:20px}
 .hero h1 em{font-style:italic;color:var(--gold)}
 .hero p{font-size:clamp(18px,2vw,21px);max-width:34ch;color:#cfd8e6}
 .stat{display:flex;gap:28px;flex-wrap:wrap;align-items:baseline}
-.stat b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(34px,4.5vw,48px);white-space:nowrap}
+.stat b{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,38px);white-space:nowrap}
 .stat span{display:block;font-size:14px;color:var(--mute)}
 .ticker{position:absolute;z-index:1;left:0;right:0;bottom:0;border-top:1px solid rgba(238,242,248,.12);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:"DM Serif Display",Georgia,serif;font-style:italic;font-size:17px;color:#c7d1e2}
 .ticker div{display:inline-block;animation:tick 80s linear infinite}
@@ -94,7 +94,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .read li h3{font-size:24px;margin-bottom:8px}
 .read li p{color:#c3cddd}
 .fine{margin-top:44px;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:18px}
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
 .tile{display:grid;gap:10px;align-content:start;padding:28px;border-radius:22px;background:var(--card);border:1px solid var(--line);cursor:pointer;text-align:left;transition:border-color .2s,transform .2s}
 .tile:hover{border-color:var(--blue);transform:translateY(-3px)}
 .prow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
@@ -140,7 +140,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}
 .toast{min-height:1.4em;font-size:14px;color:var(--blue);margin-top:18px}
 @media(max-width:860px){.times{grid-template-columns:minmax(0,1fr)}.time{min-height:0}.prow{grid-template-columns:minmax(0,1fr);gap:36px}}
-@media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}.collage{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr}.collage div:nth-child(1){grid-row:auto}.hero{padding-block:110px 120px}footer{margin-top:0}.foot{text-align:left;padding-top:20px}.view{padding-bottom:40px}.brand{font-size:19px}}
+@media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}.collage{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr}.collage div:nth-child(1){grid-row:auto}.hero{padding-block:92px 72px}footer{margin-top:0}.foot{text-align:left;padding-top:20px}.view{padding-bottom:40px}.brand{font-size:19px}}
 @media(prefers-reduced-motion:reduce){.collage div,.ticker div,.view,.panel{animation:none}}
 </style>
 </head>
@@ -153,7 +153,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
     <nav class="panel" id="nav">
       <a href="#inicio">Inicio</a>
       <a href="#aprende">Aprende a invertir</a>
-      <a href="#gratis">Gratis: por qué empezar hoy</a>
+      <a href="#gratis">Gratis</a>
       <a href="#pro" class="pro">Versión Pro</a>
       <a href="#preguntas">Preguntas</a>
       <a href="#contacto">Contacto</a>
@@ -180,7 +180,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
       <div><b>100 € al mes</b><span>durante 30 años</span></div>
       <div><b>≈ 149.000 €</b><span>habiendo puesto 36.000 €*</span></div>
     </div>
-    <div class="btns"><a class="btn" href="#aprende">Aprende a invertir</a><a class="btn ghost" href="#gratis">Por qué empezar hoy</a></div>
+    <div class="btns"><a class="btn" href="#pro">Comprar el curso</a><a class="btn ghost" href="#gratis">Empieza gratis</a></div>
     <p class="tiny">*Orientativo según la media histórica aproximada de los grandes índices (8 % anual). Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
   </div>
   <div class="ticker" aria-hidden="true"><div id="tick"></div></div>
@@ -198,9 +198,9 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
   </div>
 </div></section>
 
-<section class="view" id="empieza" aria-label="Por qué empezar hoy"><div class="wrap read">
+<section class="view" id="empieza" aria-label="¿Por qué empezar hoy?"><div class="wrap read">
   <a class="back" href="#gratis">← Volver</a>
-  <h2>Por qué empezar hoy y no mañana</h2>
+  <h2>¿Por qué empezar hoy y no mañana?</h2>
   <ol>
     <li><div><h3>El tiempo vale más que el dinero</h3><p>Cuando inviertes, tus ganancias generan nuevas ganancias. Ese efecto, el interés compuesto, necesita años para notarse. Por eso cada año cuenta.</p></div></li>
     <li><div><h3>Diez años de diferencia</h3><p>100 € al mes desde los 25 hasta los 65 años pueden convertirse en unos 349.000 €. Si empiezas a los 35, en unos 149.000 €. Mismo esfuerzo mensual, menos de la mitad del resultado.*</p></div></li>
@@ -212,16 +212,54 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
   <p class="fine">*Orientativo según la media histórica aproximada de los grandes índices (8 % anual). Rentabilidades pasadas no aseguran rentabilidades futuras. Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital.</p>
 </div></section>
 
+<section class="view" id="que" aria-label="¿Qué es invertir?"><div class="wrap read">
+  <a class="back" href="#gratis">← Volver</a>
+  <h2>¿Qué es invertir?</h2>
+  <ol><li><div><h3>Ahorrar es guardar. Invertir es poner a trabajar.</h3><p>Cuando ahorras, tu dinero se queda quieto. Cuando inviertes, lo pones en cosas que generan valor para que crezca con el tiempo.</p></div></li><li><div><h3>Comprar un trocito de las mejores empresas</h3><p>Una acción es una pequeña parte de una empresa. Si la empresa crece y gana dinero, tu parte vale más.</p></div></li><li><div><h3>Miles de empresas con un solo clic</h3><p>Con un fondo indexado compras de golpe una parte de cientos o miles de empresas de todo el mundo. Es la forma más sencilla de empezar.</p></div></li><li><div><h3>El mundo trabaja para ti</h3><p>Mientras duermes, millones de personas trabajan en esas empresas. Al invertir, participas de lo que generan.</p></div></li><li><div><h3>Paciencia, la gran ventaja</h3><p>A corto plazo los mercados suben y bajan. A largo plazo, la historia muestra que la economía tiende a crecer. El tiempo es tu mejor aliado.</p></div></li></ol>
+  <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Quiero aprender a invertir</a></div>
+  <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+</div></section>
+<section class="view" id="mitos" aria-label="Mitos sobre invertir"><div class="wrap read">
+  <a class="back" href="#gratis">← Volver</a>
+  <h2>Mitos sobre invertir</h2>
+  <ol><li><div><h3>«Invertir es para ricos»</h3><p>Falso. Hoy se puede empezar con muy poco dinero al mes. Lo que marca la diferencia no es cuánto tienes, sino cuánto tiempo dejas trabajar a tu dinero.</p></div></li><li><div><h3>«Es como apostar en el casino»</h3><p>Especular a corto plazo se parece a apostar. Invertir a largo plazo en miles de empresas es otra cosa: participas del crecimiento de la economía.</p></div></li><li><div><h3>«Hay que saber mucho de economía»</h3><p>No. Con unas pocas ideas claras puedes empezar. Por eso existe el curso de 15 minutos.</p></div></li><li><div><h3>«Hay que estar pendiente todo el día»</h3><p>Al contrario. La estrategia más sencilla es aportar cada mes de forma automática y no mirar demasiado.</p></div></li><li><div><h3>«Ahora no es buen momento»</h3><p>Nadie sabe cuál es el mejor momento. Lo que sí sabemos es que cada año que esperas es un año menos de interés compuesto.</p></div></li><li><div><h3>«En el banco está seguro»</h3><p>Parado en la cuenta, tu dinero pierde poder de compra cada año por la inflación. No hacer nada también es una decisión.</p></div></li></ol>
+  <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Rompe los mitos: aprende en 15 minutos</a></div>
+  <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+</div></section>
+<section class="view" id="coste" aria-label="El coste de no invertir"><div class="wrap read">
+  <a class="back" href="#gratis">← Volver</a>
+  <h2>El coste de no invertir</h2>
+  <ol><li><div><h3>La inflación no descansa</h3><p>Si los precios suben un 2,5 % al año, 10.000 € guardados en casa durante 20 años solo comprarán lo que hoy cuesta unos 6.100 €.*</p></div></li><li><div><h3>Lo que pierdes sin darte cuenta</h3><p>No ves el dinero desaparecer, pero cada año compra un poco menos. Es una pérdida silenciosa.</p></div></li><li><div><h3>Invertir es defenderse</h3><p>Hacer que tu dinero crezca por encima de la inflación es la forma de proteger lo que tanto te ha costado ganar.</p></div></li></ol><p class="tiny" style="margin-top:24px">*Cálculo orientativo con una inflación constante del 2,5 % anual.</p>
+  <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende a invertir en 15 minutos</a></div>
+  <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+</div></section>
+<section class="view" id="regla72" aria-label="La regla del 72"><div class="wrap read">
+  <a class="back" href="#gratis">← Volver</a>
+  <h2>La regla del 72</h2>
+  <ol><li><div><h3>Un truco para entender el tiempo</h3><p>Divide 72 entre la rentabilidad anual y sabrás, más o menos, cuántos años tarda tu dinero en duplicarse.</p></div></li><li><div><h3>Al 8 %, cada 9 años</h3><p>72 ÷ 8 = 9. Con la rentabilidad histórica orientativa de los grandes índices, tu dinero se duplicaría cada 9 años aproximadamente.</p></div></li><li><div><h3>Al 3 %, cada 24 años</h3><p>72 ÷ 3 = 24. Una cuenta que paga poco tarda casi tres veces más en duplicar tu dinero.</p></div></li><li><div><h3>De 10.000 € a 80.000 €</h3><p>Al 8 %, en 27 años tu dinero se duplica tres veces: 10.000 → 20.000 → 40.000 → 80.000 €. Sin aportar nada más.</p></div></li></ol><p class="tiny" style="margin-top:24px">Orientativo según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+  <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende a invertir en 15 minutos</a></div>
+  <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+</div></section>
+<section class="view" id="cuanto" aria-label="¿Cuánto necesitas para empezar?"><div class="wrap read">
+  <a class="back" href="#gratis">← Volver</a>
+  <h2>¿Cuánto necesitas para empezar?</h2>
+  <ol><li><div><h3>Menos de lo que crees</h3><p>Muchas plataformas permiten invertir en fondos indexados con pocos euros. No hace falta esperar a tener mucho.</p></div></li><li><div><h3>Primero, tu colchón</h3><p>Antes de invertir, ten guardados de 3 a 6 meses de gastos para imprevistos. Así nunca tendrás que vender en mal momento.</p></div></li><li><div><h3>Después, una cantidad fija al mes</h3><p>25, 50 o 100 € al mes. Lo importante es que sea constante y automático.</p></div></li><li><div><h3>Y luego, dejar que el tiempo trabaje</h3><p>Sube la cantidad cuando puedas y no toques la inversión. El resto lo hace el interés compuesto.</p></div></li></ol>
+  <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende el paso a paso en 15 minutos</a></div>
+  <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+</div></section>
 <section class="view" id="gratis" aria-label="Gratis"><div class="wrap">
   <div class="head">
     <h2>Gratis</h2>
-    <p>Las ideas que te harán querer empezar. Cada mes, más.</p>
+    <p>Todo lo que necesitas saber para querer empezar hoy.</p>
   </div>
   <div class="tiles">
-    <a class="tile" href="#empieza"><span class="tag">Disponible</span><h3>Por qué empezar hoy</h3><p>Cinco ideas sobre el valor del tiempo.</p></a>
-    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Qué es invertir</h3><p>Explicado en sencillo, sin jerga.</p></button>
-    <a class="tile" href="#calcula"><span class="tag">Disponible</span><h3>Calcula tu futuro</h3><p>Mira cuánto puede crecer tu dinero con el tiempo.</p></a>
-    <button class="tile" type="button" data-soon><span class="tag soon">Muy pronto</span><h3>Mitos sobre invertir</h3><p>Lo que te han contado y no es verdad.</p></button>
+    <a class="tile" href="#empieza"><h3>¿Por qué empezar hoy?</h3><p>El tiempo es lo más valioso que tienes.</p></a>
+    <a class="tile" href="#calcula"><h3>Calcula tu futuro</h3><p>Mira cuánto puede crecer tu dinero.</p></a>
+    <a class="tile" href="#que"><h3>¿Qué es invertir?</h3><p>Explicado en sencillo, sin jerga.</p></a>
+    <a class="tile" href="#mitos"><h3>Mitos sobre invertir</h3><p>Lo que te han contado y no es verdad.</p></a>
+    <a class="tile" href="#coste"><h3>El coste de no invertir</h3><p>Lo que pierdes cada año sin darte cuenta.</p></a>
+    <a class="tile" href="#regla72"><h3>La regla del 72</h3><p>Cuándo se duplica tu dinero.</p></a>
+    <a class="tile" href="#cuanto"><h3>¿Cuánto necesitas para empezar?</h3><p>Menos de lo que crees.</p></a>
   </div>
   <p class="toast" id="toast" role="status"></p>
 </div></section>
@@ -314,7 +352,7 @@ function show(){
   if(!el||!el.classList.contains('view'))id='inicio';
   views.forEach(v=>v.classList.toggle('on',v.id===id));
   document.body.classList.toggle('home',id==='inicio');
-  const sect=(id==='empieza'||id==='calcula')?'gratis':id;
+  const sect=['empieza','calcula','que','mitos','coste','regla72','cuanto'].includes(id)?'gratis':id;
   links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sect));
   menu.open=false;
   window.scrollTo(0,0);
