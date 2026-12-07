@@ -19,7 +19,7 @@ Todo lo aprendido se resume en un documento que cabe en un folio. Rellénalo en 
    - ____________________ (___ %)
    - ____________________ (___ %)
 6. **Mi entidad:** ____________
-7. **Mi automatización:** ______ € el día ___ de cada mes.
+7. **Mi automatización:** ______ € cada semana (o cada mes, el día ___).
 8. **Mis reglas:**
    - No vendo por caídas.
    - Reviso una vez al año, el ____ de ______.
@@ -110,10 +110,12 @@ Revisa el colchón (más meses), plantéate un seguro de vida si alguien depende
 
 ### La bolsa cae un 30 %
 
-1. No vendas.
+Un año puede ganar un 30 %, el siguiente un 20 %, el siguiente un 25 %... y al siguiente caer un 30 %. Es parte del camino.
+
+1. No vendas. Espera a que se recupere.
 2. Relee tu plan.
 3. Sigue aportando (estás comprando más barato).
-4. Si tienes dinero extra y colchón completo, considera adelantar aportaciones.
+4. Si tienes dinero extra y colchón completo, mete un poco más: estás comprando en rebajas.
 5. Si te das cuenta de que lo pasas fatal, cambia tu reparto **cuando se haya recuperado**, no en mitad de la caída.
 
 ---
@@ -121,6 +123,10 @@ Revisa el colchón (más meses), plantéate un seguro de vida si alguien depende
 ## Lección 6.5 · Cómo sacar el dinero cuando llegue el momento (10 min)
 
 Invertir es la mitad del camino. La otra mitad es retirar con cabeza.
+
+### Elige bien el momento
+
+La mayoría de los años la bolsa está en máximos históricos o cerca. Si vas a retirar una parte, hazlo en esos momentos, **nunca en mitad de una caída**: para eso tienes el colchón y la renta fija.
 
 ### Antes de la fecha
 
@@ -151,7 +157,7 @@ Estudios con datos históricos de EE. UU. (el más conocido, el llamado *Trinity
 5. Paga lo mínimo posible en comisiones.
 6. En España, aprovecha los traspasos de los fondos.
 7. Usa entidades reguladas y compruébalas en la CNMV.
-8. Automatiza: el día después de cobrar, se invierte solo.
+8. Automatiza: un plan cada semana y se invierte solo.
 9. Cuando caiga, no vendas.
 10. Revisa una vez al año, rebalancea y sube la aportación.
 11. Desconfía de lo que no entiendes y de lo que promete demasiado.
@@ -194,4 +200,4 @@ Tu lista de hoy:
 
 ---
 
-<small>**Aviso legal.** Este curso es formación financiera general. No es asesoramiento financiero, fiscal ni una recomendación personalizada de inversión. Los productos, carteras y entidades que se mencionan son ejemplos formativos; sus condiciones y la normativa pueden cambiar. Antes de invertir, valora tu situación personal y, si lo necesitas, consulta con un asesor registrado en la CNMV o un asesor fiscal. Las cifras con un 8 % anual son orientativas según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras. Invertir conlleva riesgo de pérdida.</small>
+<small>**Aviso legal.** Este curso es formación financiera general. No es asesoramiento financiero, fiscal ni una recomendación personalizada de inversión. Los productos, carteras y entidades que se mencionan son ejemplos formativos; sus condiciones y la normativa pueden cambiar. Contiene un enlace de invitación de Trade Republic por el que Akrasia Finanzas puede recibir una ventaja. Antes de invertir, valora tu situación personal y, si lo necesitas, consulta con un asesor registrado en la CNMV o un asesor fiscal. Las cifras con un 8 % anual son orientativas según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras. Invertir conlleva riesgo de pérdida.</small>

@@ -39,6 +39,8 @@ También puedes prestar dinero (a un Estado o a una empresa) a cambio de interes
 
 Ganar intereses sobre los intereses. Es el motor de todo.
 
+Piensa en una **bola de nieve** rodando cuesta abajo: al principio casi no crece, pero cada vuelta coge más nieve, y cuanto más grande es, más coge en la siguiente. Por eso lo más valioso no es cuánto dinero tienes, sino **cuándo empiezas**.
+
 Imagina 10.000 € al 8 % anual:
 
 - Año 1: ganas 800 € → 10.800 €
@@ -59,6 +61,8 @@ Cada año ganas un poco más que el anterior, sin hacer nada distinto. Al princi
 | 40 | 48.000 € | ~324.200 € |
 
 <small>Orientativo según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras.</small>
+
+**"¿Para qué quiero dinero a los 65?"** Esto no es solo para la jubilación: **puedes retirar cuando quieras**. Si empiezas a los 25 con 100 € al mes y a los 50 lo necesitas, tendrías unos **91.500 €** habiendo puesto 30.000 €. La entrada de un piso, ayudar a tus hijos o simplemente tranquilidad.
 
 **La regla del 72:** divide 72 entre la rentabilidad anual y sabrás cuántos años tarda tu dinero en duplicarse. Al 8 %: 72 / 8 = 9 años.
 
@@ -305,30 +309,39 @@ Es la entidad que te permite comprar y vender inversiones y que te las guarda. P
 
 **Tus inversiones no son del bróker.** Están a tu nombre, separadas de su patrimonio. Si el bróker quebrara, los fondos y acciones siguen siendo tuyos. Además, en España existe el **Fondo de Garantía de Inversiones (FOGAIN)**, que cubre hasta 100.000 € si la entidad no pudiera devolverte tus valores (por ejemplo, por un fraude). En otros países de la UE hay sistemas parecidos, con sus propios límites.
 
-## 4.2 Qué mirar antes de elegir
+## 4.2 Nuestra recomendada para empezar: Trade Republic
 
-1. **Regulado.** Busca la entidad en la web de la CNMV (o del Banco de España, si es un banco). Si es extranjera, que opere en España con pasaporte europeo y conste en la CNMV.
-2. **Costes.** Custodia, compra, venta, cambio de divisa, traspaso de salida.
-3. **Productos.** ¿Tiene los fondos indexados o ETF que quieres?
-4. **Aportaciones periódicas.** ¿Puedes programar 100 € al mes gratis?
-5. **Fiscalidad.** ¿Es una entidad española o con sucursal en España que te retiene y da los datos a Hacienda? ¿Te da informe fiscal? (Módulo 5.)
-6. **App y atención.** Que la entiendas y que respondan.
+Para empezar, **nos gusta Trade Republic**:
 
-## 4.3 Opciones en España (ejemplos formativos)
+- **La app más cómoda y dinámica.** En 2 minutos sabes usarla.
+- **Planes de inversión automáticos** semanales o mensuales, sin comisión de compra, desde 1 €.
+- **Fondos indexados y ETF.** Con los fondos puedes hacer traspasos sin impuestos (módulo 5).
+- **Sin comisión de custodia**, y el dinero sin invertir te da intereses.
+- Compras sueltas fuera del plan: 1 € por operación.
 
-Las condiciones cambian a menudo. Usa esta tabla como mapa y comprueba precios en su web antes de abrir nada.
+**Su punto débil: el *spread*.** Es la diferencia entre el precio al que puedes comprar y al que puedes vender en ese momento. En apps sencillas suele ser algo más alto que en brókers avanzados, sobre todo fuera del horario de bolsa. Para quien aporta poco a poco, compensa la comodidad.
+
+👉 **Abre tu cuenta con nuestro enlace: [ENLACE DE INVITACIÓN DE TRADE REPUBLIC]**
+
+<small>Es un enlace de invitación: si te registras con él, Akrasia Finanzas puede recibir una pequeña ventaja de Trade Republic, sin ningún coste para ti.</small>
+
+**¿Y cuando sepas más?** Para usuarios avanzados hay brókers más completos, como **Interactive Brokers**. No hace falta mover lo que ya tienes: lo más sencillo es dejarlo en Trade Republic y meter el dinero nuevo en el otro. Así, además, repartes tu dinero entre dos entidades.
+
+## 4.3 Otras opciones en España (ejemplos formativos)
+
+Cada uno puede usar el bróker que quiera. Estas son otras opciones conocidas:
 
 | Tipo | Ejemplos | Bueno para | A tener en cuenta |
 |---|---|---|---|
 | Banco/bróker español con fondos indexados | MyInvestor, Openbank, Renta 4, Selfbank | Fondos indexados con traspasos y fiscalidad española sencilla | Revisa que no haya custodia y qué fondos tienen |
 | Roboadvisor | Indexa Capital, carteras de MyInvestor, Finizens | No tomar decisiones: eliges perfil y ellos gestionan | Cobran una pequeña comisión de gestión además del fondo; puede haber importe mínimo |
-| Bróker con planes de ahorro en ETF | Trade Republic, Scalable Capital | Aportar poco dinero a ETF de forma automática | Mira cómo gestiona la fiscalidad en España y dónde se custodian los valores |
-| Brókers internacionales | Interactive Brokers, DEGIRO | Usuarios avanzados, acciones de todo el mundo | Normalmente no retienen en España: lo declaras tú; posible modelo 720 |
+| App con planes automáticos | Trade Republic (nuestra recomendada), Scalable Capital | Empezar fácil y automatizar | Spread algo más alto que brókers avanzados |
+| Brókers avanzados | Interactive Brokers, DEGIRO | Usuarios avanzados, acciones de todo el mundo | Más complejos; la parte fiscal suele ser cosa tuya |
 | Banco tradicional | Tu banco de siempre | Comodidad | Suelen ofrecer fondos caros: pregunta el TER y compara |
 
 ## 4.4 Fondos y ETF: ¿dónde va cada uno?
 
-- **Si eliges fondos indexados:** busca una entidad que los comercialice sin custodia y con muchos índices (los bancos/brókers españoles de la tabla).
+- **Si eliges fondos indexados:** Trade Republic los tiene, igual que los bancos/brókers españoles de la tabla.
 - **Si eliges ETF:** busca planes de ahorro gratis o comisiones de compra muy bajas.
 - **Si no quieres decidir:** roboadvisor.
 
@@ -346,11 +359,16 @@ Normalmente en 1-2 días está operativa.
 ## 4.6 Programar la aportación automática
 
 1. Busca el fondo o ETF por **ISIN** (un código de 12 caracteres que identifica cada producto, por ejemplo IE00BYX5NX33).
-2. Haz la primera compra.
-3. Activa la **aportación periódica**: importe, día del mes, producto.
-4. Si el bróker no tira directamente de tu cuenta, programa en tu banco una transferencia mensual el mismo día.
+2. Crea un **plan de inversión**: producto, importe y frecuencia.
+3. Programa en tu banco una transferencia mensual al bróker el día después de cobrar, para que siempre haya dinero para el plan.
 
-**Truco:** pon la aportación 1-2 días después de cobrar. Así el dinero sale antes de que puedas gastarlo.
+**Lo que nos gusta: cada semana, no cada mes.** Casi todo el mundo invierte una vez al mes. A nosotros nos gusta más 25 € cada semana:
+
+- **Compras 52 veces al año en vez de 12**, así que tu precio medio se parece mucho más a lo que fue de verdad el año. No dependes de si el día de compra la bolsa estaba alta o baja.
+- **25 € a la semana son 1.300 € al año**, no 1.200 €. Sin notarlo, inviertes un poco más.
+- En 25 años al 8 %: **~98.900 €** con 25 €/semana frente a **~91.500 €** con 100 €/mes.
+
+<small>Orientativo según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras.</small>
 
 ## 4.7 Fondo monetario para el colchón
 
@@ -484,9 +502,11 @@ Y nada más. El resto del año, a vivir.
 
 Va a pasar. Este es el guion:
 
-1. **No vendas.** Las caídas son temporales; vender las hace permanentes.
-2. **No mires cada día.** Borra la app del móvil de inicio si hace falta.
-3. **Sigue aportando.** Tu aportación compra más barato.
+Un año la bolsa puede ganar un 30 %, el siguiente un 20 %, el siguiente un 25 %... y al siguiente caer un 30 %. Es normal.
+
+1. **No vendas.** Espera a que se recupere. Las caídas son temporales; vender las hace permanentes.
+2. **No mires cada día.** Quita la app de la pantalla de inicio si hace falta.
+3. **Sigue aportando, e incluso mete más si te sobra.** Estás comprando en rebajas.
 4. **Relee tu plan** (6.1).
 5. Si de verdad no puedes dormir, la próxima vez ajusta la cartera hacia más renta fija **cuando el mercado se haya recuperado**, no en mitad de la caída.
 
@@ -498,7 +518,8 @@ Va a pasar. Este es el guion:
 - Comprar lo que más ha subido el último año.
 - Pagar comisiones del 2 % sin saberlo.
 - Invertir el dinero del colchón.
-- Pensar que 50 o 100 € al mes "no merecen la pena".
+- Pensar que 25 € a la semana "no merecen la pena".
+- Sacar dinero en mitad de una caída. Si vas a retirar, mejor cuando la bolsa está en máximos o cerca, que es lo normal la mayoría de años.
 
 ## 6.6 Resumen del curso en 10 frases
 
@@ -509,7 +530,7 @@ Va a pasar. Este es el guion:
 5. Las comisiones importan más de lo que parece.
 6. En España, los fondos indexados tienen la ventaja de los traspasos.
 7. Elige una entidad regulada y barata.
-8. Programa una aportación automática y olvídate.
+8. Programa una aportación automática (nos gusta cada semana) y olvídate.
 9. Cuando caiga, no vendas.
 10. Revisa una vez al año y sube la aportación cuando puedas.
 
@@ -517,4 +538,4 @@ Va a pasar. Este es el guion:
 
 ---
 
-<small>**Aviso legal.** Este curso es formación financiera general. No es asesoramiento financiero, fiscal ni una recomendación personalizada de inversión. Los productos, carteras y entidades que se mencionan son ejemplos formativos; sus condiciones pueden cambiar. Antes de invertir, valora tu situación personal y, si lo necesitas, consulta con un asesor registrado en la CNMV o un asesor fiscal. Las cifras con un 8 % anual son orientativas según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras. Invertir conlleva riesgo de pérdida.</small>
+<small>**Aviso legal.** Este curso es formación financiera general. No es asesoramiento financiero, fiscal ni una recomendación personalizada de inversión. Los productos, carteras y entidades que se mencionan son ejemplos formativos; sus condiciones pueden cambiar. Contiene un enlace de invitación de Trade Republic por el que Akrasia Finanzas puede recibir una ventaja. Antes de invertir, valora tu situación personal y, si lo necesitas, consulta con un asesor registrado en la CNMV o un asesor fiscal. Las cifras con un 8 % anual son orientativas según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras. Invertir conlleva riesgo de pérdida.</small>

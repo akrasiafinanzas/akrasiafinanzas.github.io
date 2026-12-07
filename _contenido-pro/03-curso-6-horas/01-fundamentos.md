@@ -75,6 +75,8 @@ No para hacerte rico, sino para **estabilizar**. Cuando la bolsa cae fuerte, los
 
 El interés compuesto es ganar sobre lo ganado. Su fuerza depende de tres cosas: **cuánto** aportas, **qué rentabilidad** obtienes y, sobre todo, **cuánto tiempo** pasa.
 
+Es una **bola de nieve** rodando cuesta abajo: al principio casi no crece, pero cada vuelta coge más nieve, y cuanto más grande es, más coge en la siguiente. Por eso lo más valioso no es el dinero que tienes, sino **empezar antes**.
+
 ### 100 € al mes al 8 % anual
 
 | Años | Aportado | Valor | De ello, lo que pone el tiempo |
@@ -93,6 +95,14 @@ El interés compuesto es ganar sobre lo ganado. Su fuerza depende de tres cosas:
 Al 8 %, a los 65 años Laura tiene unos 182.000 € y Pablo unos 142.000 €. **Laura puso la tercera parte y tiene más.** Así de poderoso es el tiempo.
 
 <small>Orientativo según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras.</small>
+
+### "¿Para qué quiero dinero a los 65?"
+
+Esto no es solo para la jubilación: **puedes retirar cuando quieras**. Lucía empieza a los 25 con 100 € al mes, que no le suponen nada. A los 50 anda justa, abre la cuenta y tiene **unos 91.500 €** habiendo puesto 30.000 €. Le da para la entrada del piso de vacaciones que siempre quiso.
+
+### ¿Y si la bolsa baja mientras aporto?
+
+Como compras de forma constante, a veces compras caro y a veces barato, y lo barato compensa lo caro. A eso se le llama **promediar el coste**. Es la razón por la que no tienes que preocuparte de si un mes sube o baja.
 
 ### La regla del 72
 

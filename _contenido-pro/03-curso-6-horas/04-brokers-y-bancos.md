@@ -62,22 +62,37 @@ Si tu bróker cobra 2 € por compra, cada mes pagas un **2 %** de lo que invier
 
 ## Lección 4.4 · Comparar entidades en España (10 min)
 
+### Nuestra recomendada para empezar: Trade Republic
+
+- **La app más cómoda y dinámica:** en 2 minutos sabes usarla.
+- **Planes de inversión automáticos** semanales, quincenales o mensuales, sin comisión de compra, desde 1 €.
+- **Fondos indexados y ETF.** Con los fondos puedes hacer traspasos sin impuestos (módulo 5).
+- **Sin custodia**; compras sueltas a 1 € por operación; el dinero sin invertir te da intereses.
+- **Su punto débil, el *spread*:** la diferencia entre el precio de compra y el de venta es algo más alta que en brókers avanzados, sobre todo fuera del horario de bolsa. Para quien aporta poco a poco, compensa la comodidad. Si haces compras sueltas, hazlas en horario de mercado.
+
+👉 **Abre tu cuenta con nuestro enlace: [ENLACE DE INVITACIÓN DE TRADE REPUBLIC]**
+
+<small>Es un enlace de invitación: si te registras con él, Akrasia Finanzas puede recibir una pequeña ventaja de Trade Republic, sin ningún coste para ti.</small>
+
+**Para usuarios avanzados:** cuando controles más, brókers como **Interactive Brokers** dan acceso a casi todo el mundo con costes muy bajos, a cambio de más complejidad. No hace falta mover lo que ya tienes: deja en Trade Republic lo invertido y mete el dinero nuevo en el otro. Mover ETF entre brókers puede tener coste y lleva tiempo; así te lo ahorras y, de paso, repartes tu dinero entre dos entidades.
+
+Cada uno puede usar el bróker que quiera. Estas son las demás opciones que te vas a encontrar.
+
 ### Los cinco tipos que te vas a encontrar
 
 | Tipo | Ejemplos | Puntos fuertes | A vigilar |
 |---|---|---|---|
 | Banco/bróker español con fondos indexados | MyInvestor, Openbank, Renta 4, Selfbank | Fondos indexados, traspasos, fiscalidad española sencilla (retienen e informan a Hacienda) | Qué fondos ofrecen y si hay custodia |
 | Roboadvisor | Indexa Capital, carteras de MyInvestor, Finizens, otros | Cero decisiones, rebalanceo automático | Comisión de gestión, mínimos |
-| Bróker europeo con planes de ahorro en ETF | Trade Republic, Scalable Capital | Aportaciones pequeñas a ETF baratas o gratis | Cómo gestiona la fiscalidad española, dónde están custodiados los valores, modelo 720 |
+| App con planes automáticos | Trade Republic (nuestra recomendada), Scalable Capital | Empezar fácil, aportaciones pequeñas gratis | Spread algo más alto |
 | Bróker internacional avanzado | Interactive Brokers, DEGIRO | Acceso a casi todos los mercados, costes bajos | Fiscalidad a cargo tuyo, más complejidad |
 | Banco tradicional | Tu banco de siempre | Comodidad | Fondos propios caros; pregunta siempre el TER |
 
 ### La tabla de decisión que nos gusta
 
-1. **¿Quieres fondos indexados y la ventaja de los traspasos?** → Entidad española (o con sucursal en España) que comercialice indexados sin custodia.
+1. **¿Empiezas y quieres algo cómodo?** → Trade Republic, con un plan semanal.
 2. **¿No quieres decidir nada?** → Roboadvisor.
-3. **¿Prefieres ETF y aportas poco?** → Bróker con planes de ahorro gratis.
-4. **¿Quieres acciones de medio mundo y sabes lo que haces?** → Bróker internacional, asumiendo la parte fiscal.
+3. **¿Ya controlas y quieres el máximo de mercados al mínimo coste?** → Interactive Brokers, asumiendo más complejidad y la parte fiscal.
 
 ### Entidad española o extranjera: la diferencia práctica
 
@@ -87,8 +102,6 @@ Si tu bróker cobra 2 € por compra, cada mes pagas un **2 %** de lo que invier
 | Datos en tu borrador de la renta | Sí | No: los metes tú |
 | Modelo 720 si superas 50.000 € | No aplica | Puede aplicar |
 | Comodidad fiscal | Alta | Media/baja |
-
-Antes de abrir, pregunta o busca en su web: **¿me retenéis en España? ¿Me dais informe fiscal español? ¿Dónde se custodian mis valores?**
 
 ### ¿Una sola entidad o varias?
 
@@ -136,7 +149,15 @@ Muchas entidades permiten abrir cuentas de inversión a nombre de menores, gesti
 
 - **Fondos:** "aportación periódica" o "suscripción periódica": producto, importe, día.
 - **ETF:** "plan de ahorro" o "plan de inversión": producto, importe, frecuencia.
-- **Banco:** transferencia periódica al bróker el día anterior, si hace falta.
+- **Banco:** transferencia periódica al bróker el día después de cobrar.
+
+**Lo que nos gusta: cada semana, no cada mes.** Casi todo el mundo invierte una vez al mes. A nosotros nos gusta más 25 € cada semana:
+
+- **Compras 52 veces al año en vez de 12**, así que tu precio medio se parece mucho más a lo que fue de verdad el año. No dependes de si el día de compra la bolsa estaba alta o baja.
+- **25 € a la semana son 1.300 € al año**, no 1.200 €. Sin notarlo, inviertes un poco más.
+- En 25 años al 8 %: **~98.900 €** con 25 €/semana frente a **~91.500 €** con 100 €/mes. Ojo: casi toda la diferencia viene de aportar 100 € más al año; la ventaja de comprar más veces es sobre todo un precio medio más estable.
+
+<small>Orientativo según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras.</small>
 
 ### Hacer un traspaso entre fondos
 
