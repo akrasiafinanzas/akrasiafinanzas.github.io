@@ -74,6 +74,7 @@ details.menu[open] summary{border-color:var(--gold)}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .head{display:grid;gap:14px;margin-bottom:48px;max-width:640px}
 .head p{color:var(--mute);font-size:18px}
+.mute{color:var(--mute)}
 .times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .time{display:grid;gap:14px;align-content:start;padding:30px;border-radius:22px;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);min-height:260px;transition:transform .2s,border-color .2s}
 .time:hover{transform:translateY(-4px);border-color:var(--gold)}
@@ -104,6 +105,9 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .list{list-style:none;margin:0;padding:0;display:grid;gap:12px;color:#c3cddd;font-size:16px}
 .list li::before{content:"✦";color:var(--gold);margin-right:12px;font-size:12px}
 .note{font-size:14px;color:var(--mute)}
+.protip{margin-top:36px;padding:18px 22px;border-radius:16px;background:rgba(217,185,110,.08);border:1px solid rgba(217,185,110,.3);color:#d8dfeb;font-size:16px}
+.protip b{color:var(--gold);font-weight:600}
+.protip a{color:var(--gold);white-space:nowrap}
 .tiny,.hero .tiny{font-size:11px;line-height:1.4;color:rgba(147,163,191,.75);max-width:52ch}
 .bigq{margin:0;font-family:"DM Serif Display",Georgia,serif;font-style:italic;font-size:clamp(28px,3.4vw,40px);line-height:1.2}
 .bigq cite{display:block;margin-top:18px;font-family:Manrope,sans-serif;font-style:normal;font-size:15px;color:var(--mute)}
@@ -116,7 +120,7 @@ details.q p{padding-bottom:24px;color:var(--mute)}
 footer{position:relative;margin-top:-56px;z-index:1}
 .foot{max-width:1080px;margin:0 auto;padding:16px max(6vw,20px) 18px;font-size:12px;color:rgba(147,163,191,.8);text-align:right}
 body.home .foot{display:none}
-.mail{display:inline-block;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(24px,4vw,40px);color:var(--gold);border-bottom:1px solid rgba(217,185,110,.4);overflow-wrap:anywhere}
+.mail{display:inline-block;justify-self:start;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(22px,2.6vw,30px);color:var(--gold);border-bottom:1px solid rgba(217,185,110,.4);overflow-wrap:anywhere}
 .mail:hover{border-color:var(--gold)}
 .calc{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:start}
 .ctl{display:grid;gap:6px;padding:26px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
@@ -208,6 +212,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
     <li><div><h3>No invertir también tiene un coste</h3><p>Con la inflación, el dinero parado compra cada año un poco menos. Esperar no es neutral.</p></div></li>
     <li><div><h3>Empezar es más sencillo de lo que parece</h3><p>Un colchón para imprevistos, un fondo que reparta tu dinero entre muchas empresas y una aportación automática cada mes. Ese es el camino.</p></div></li>
   </ol>
+  <p class="protip"><b>En la versión Pro</b> aprendes a montar tu plan desde hoy mismo, en solo 15 minutos. <a href="#pro">Ver la versión Pro →</a></p>
   <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende a invertir en 15 minutos</a></div>
   <p class="fine">*Orientativo según la media histórica aproximada de los grandes índices (8 % anual). Rentabilidades pasadas no aseguran rentabilidades futuras. Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital.</p>
 </div></section>
@@ -216,13 +221,14 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
   <a class="back" href="#gratis">← Volver</a>
   <h2>¿Qué es invertir?</h2>
   <ol><li><div><h3>Ahorrar es guardar. Invertir es poner a trabajar.</h3><p>Cuando ahorras, tu dinero se queda quieto. Cuando inviertes, lo pones en cosas que generan valor para que crezca con el tiempo.</p></div></li><li><div><h3>Comprar un trocito de las mejores empresas</h3><p>Una acción es una pequeña parte de una empresa. Si la empresa crece y gana dinero, tu parte vale más.</p></div></li><li><div><h3>Miles de empresas con un solo clic</h3><p>Con un fondo indexado compras de golpe una parte de cientos o miles de empresas de todo el mundo. Es la forma más sencilla de empezar.</p></div></li><li><div><h3>El mundo trabaja para ti</h3><p>Mientras duermes, millones de personas trabajan en esas empresas. Al invertir, participas de lo que generan.</p></div></li><li><div><h3>Paciencia, la gran ventaja</h3><p>A corto plazo los mercados suben y bajan. A largo plazo, la historia muestra que la economía tiende a crecer. El tiempo es tu mejor aliado.</p></div></li></ol>
+  <p class="protip"><b>En la versión Pro</b> te enseñamos qué productos existen, cómo compararlos y cuáles nos parecen más interesantes para empezar. <a href="#pro">Ver la versión Pro →</a></p>
   <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Quiero aprender a invertir</a></div>
   <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
 </div></section>
 <section class="view" id="mitos" aria-label="Mitos sobre invertir"><div class="wrap read">
   <a class="back" href="#gratis">← Volver</a>
   <h2>Mitos sobre invertir</h2>
-  <ol><li><div><h3>«Invertir es para ricos»</h3><p>Falso. Hoy se puede empezar con muy poco dinero al mes. Lo que marca la diferencia no es cuánto tienes, sino cuánto tiempo dejas trabajar a tu dinero.</p></div></li><li><div><h3>«Es como apostar en el casino»</h3><p>Especular a corto plazo se parece a apostar. Invertir a largo plazo en miles de empresas es otra cosa: participas del crecimiento de la economía.</p></div></li><li><div><h3>«Hay que saber mucho de economía»</h3><p>No. Con unas pocas ideas claras puedes empezar. Por eso existe el curso de 15 minutos.</p></div></li><li><div><h3>«Hay que estar pendiente todo el día»</h3><p>Al contrario. La estrategia más sencilla es aportar cada mes de forma automática y no mirar demasiado.</p></div></li><li><div><h3>«Ahora no es buen momento»</h3><p>Nadie sabe cuál es el mejor momento. Lo que sí sabemos es que cada año que esperas es un año menos de interés compuesto.</p></div></li><li><div><h3>«En el banco está seguro»</h3><p>Parado en la cuenta, tu dinero pierde poder de compra cada año por la inflación. No hacer nada también es una decisión.</p></div></li></ol>
+  <ol><li><div><h3>«Invertir es para ricos»</h3><p>Falso. Hoy se puede empezar con muy poco dinero al mes. Lo que marca la diferencia no es cuánto tienes, sino cuánto tiempo dejas trabajar a tu dinero.</p></div></li><li><div><h3>«Es como apostar en el casino»</h3><p>Ni de lejos. En el casino, a la larga, siempre gana la banca. Al invertir a largo plazo en miles de empresas te conviertes en dueño de una parte de la economía y creces con ella.</p></div></li><li><div><h3>«Hay que saber mucho de economía»</h3><p>Al contrario. Con tres o cuatro ideas claras puedes empezar. Por eso existe el curso de 15 minutos.</p></div></li><li><div><h3>«Hay que estar pendiente todo el día»</h3><p>Al contrario. Programas una aportación automática cada mes y te olvidas. Puedes pasar 15 años sin mirarlo, o los que quieras. Y el día que lo necesites, tendrás un buen colchón esperándote.</p></div></li><li><div><h3>«Ahora no es buen momento»</h3><p>Nadie sabe cuál es el mejor momento. Lo que sí sabemos es que cada año que esperas es un año menos de interés compuesto.</p><p class="protip"><b>En la versión Pro</b> te contamos cómo pensamos sobre cuándo comprar y por qué no conviene vender en las caídas. <a href="#pro">Ver la versión Pro →</a></p></div></li><li><div><h3>«En el banco está seguro»</h3><p>Parado en la cuenta, tu dinero pierde poder de compra cada año por la inflación. No hacer nada también es una decisión.</p></div></li></ol>
   <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Rompe los mitos: aprende en 15 minutos</a></div>
   <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
 </div></section>
@@ -230,6 +236,7 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
   <a class="back" href="#gratis">← Volver</a>
   <h2>El coste de no invertir</h2>
   <ol><li><div><h3>La inflación no descansa</h3><p>Si los precios suben un 2,5 % al año, 10.000 € guardados en casa durante 20 años solo comprarán lo que hoy cuesta unos 6.100 €.*</p></div></li><li><div><h3>Lo que pierdes sin darte cuenta</h3><p>No ves el dinero desaparecer, pero cada año compra un poco menos. Es una pérdida silenciosa.</p></div></li><li><div><h3>Invertir es defenderse</h3><p>Hacer que tu dinero crezca por encima de la inflación es la forma de proteger lo que tanto te ha costado ganar.</p></div></li></ol><p class="tiny" style="margin-top:24px">*Cálculo orientativo con una inflación constante del 2,5 % anual.</p>
+  <p class="protip"><b>En la versión Pro</b> te enseñamos cómo proteger tus ahorros de la inflación. <a href="#pro">Ver la versión Pro →</a></p>
   <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende a invertir en 15 minutos</a></div>
   <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
 </div></section>
@@ -237,14 +244,17 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
   <a class="back" href="#gratis">← Volver</a>
   <h2>La regla del 72</h2>
   <ol><li><div><h3>Un truco para entender el tiempo</h3><p>Divide 72 entre la rentabilidad anual y sabrás, más o menos, cuántos años tarda tu dinero en duplicarse.</p></div></li><li><div><h3>Al 8 %, cada 9 años</h3><p>72 ÷ 8 = 9. Con la rentabilidad histórica orientativa de los grandes índices, tu dinero se duplicaría cada 9 años aproximadamente.</p></div></li><li><div><h3>Al 3 %, cada 24 años</h3><p>72 ÷ 3 = 24. Una cuenta que paga poco tarda casi tres veces más en duplicar tu dinero.</p></div></li><li><div><h3>De 10.000 € a 80.000 €</h3><p>Al 8 %, en 27 años tu dinero se duplica tres veces: 10.000 → 20.000 → 40.000 → 80.000 €. Sin aportar nada más.</p></div></li></ol><p class="tiny" style="margin-top:24px">Orientativo según la media histórica aproximada de los grandes índices. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+  <p class="protip"><b>En la versión Pro</b> descubres dónde y cómo buscar esa rentabilidad a largo plazo. <a href="#pro">Ver la versión Pro →</a></p>
   <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende a invertir en 15 minutos</a></div>
   <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
 </div></section>
 <section class="view" id="cuanto" aria-label="¿Cuánto necesitas para empezar?"><div class="wrap read">
   <a class="back" href="#gratis">← Volver</a>
   <h2>¿Cuánto necesitas para empezar?</h2>
-  <ol><li><div><h3>Menos de lo que crees</h3><p>Muchas plataformas permiten invertir en fondos indexados con pocos euros. No hace falta esperar a tener mucho.</p></div></li><li><div><h3>Primero, tu colchón</h3><p>Antes de invertir, ten guardados de 3 a 6 meses de gastos para imprevistos. Así nunca tendrás que vender en mal momento.</p></div></li><li><div><h3>Después, una cantidad fija al mes</h3><p>25, 50 o 100 € al mes. Lo importante es que sea constante y automático.</p></div></li><li><div><h3>Y luego, dejar que el tiempo trabaje</h3><p>Sube la cantidad cuando puedas y no toques la inversión. El resto lo hace el interés compuesto.</p></div></li></ol>
-  <div class="btns" style="margin-top:44px"><a class="btn" href="#aprende">Aprende el paso a paso en 15 minutos</a></div>
+  <ol><li><div><h3>Menos de lo que crees</h3><p>Muchas plataformas permiten invertir en fondos indexados con pocos euros. No hace falta esperar a tener mucho.</p></div></li><li><div><h3>Primero, tu colchón</h3><p>Antes de invertir, ten guardados de 3 a 6 meses de gastos para imprevistos. Así nunca tendrás que vender en mal momento.</p></div></li><li><div><h3>Después, una cantidad fija al mes</h3><p>25, 50 o 100 € al mes. Lo importante es que sea constante y automático.</p></div></li><li><div><h3>Y luego, dejar que el tiempo trabaje</h3><p>Sube la cantidad cuando puedas y no toques la inversión. Puedes incluso olvidarte de la contraseña y recuperarla dentro de 15 años. 100 € al mes durante 15 años pueden convertirse en unos 34.600 €, casi la entrada de un piso, habiendo puesto 18.000 €.*</p></div></li></ol>
+  <p class="tiny" style="margin-top:24px">*Orientativo según la media histórica aproximada de los grandes índices (8 % anual). Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
+  <p class="protip"><b>En la versión Pro</b> te explicamos paso a paso cómo programar tu aportación automática. <a href="#pro">Ver la versión Pro →</a></p>
+  <div class="btns" style="margin-top:32px"><a class="btn" href="#aprende">Aprende el paso a paso en 15 minutos</a></div>
   <p class="fine">Contenido formativo, no asesoramiento financiero. Invertir conlleva riesgos, incluida la pérdida del capital. Rentabilidades pasadas no aseguran rentabilidades futuras.</p>
 </div></section>
 <section class="view" id="gratis" aria-label="Gratis"><div class="wrap">
@@ -295,8 +305,9 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
     <h3>Versión Pro</h3>
     <div class="price">9,99 €<small>pago único</small></div>
     <ul class="list">
+      <li>Todo el temario completo, para pasar de 0 a 10 en inversión</li>
       <li>Aprende a invertir en 15 minutos, 2 horas o 6 horas</li>
-      <li>Los seis módulos completos</li>
+      <li>Respondo personalmente a todas tus dudas</li>
       <li>Excel conectado para tu plan</li>
       <li>Brokers, herramientas y fiscalidad en España</li>
       <li>Acceso para siempre</li>
@@ -309,19 +320,24 @@ svg text{font:13px Manrope,sans-serif;fill:var(--mute)}
 
 <section class="view" id="preguntas" aria-label="Preguntas"><div class="wrap">
   <div class="head"><h2>Preguntas</h2></div>
-  <details class="q"><summary>¿Necesito mucho dinero?</summary><p>No. Se puede empezar con poco. Lo importante es empezar pronto y ser constante.</p></details>
+  <details class="q"><summary>¿Necesito mucho dinero?</summary><p>No. Lo importante es empezar pronto y ser constante, y ser constante no es estar encima: programas una orden de 100 € al mes y te olvidas. Dentro de 15 años lo abres y ahí estará tu dinero trabajando.</p></details>
   <details class="q"><summary>¿Necesito saber algo antes?</summary><p>No. Empezamos desde cero.</p></details>
-  <details class="q"><summary>¿Me diréis en qué invertir?</summary><p>No. Es formación: aprendes a entender y comparar para decidir tú.</p></details>
+  <details class="q"><summary>¿Me diréis en qué invertir?</summary><p>Es formación: aprendes a entender y comparar para decidir tú. En la versión Pro te contamos qué productos nos gustan más y por qué, como ejemplo para aprender, no como una recomendación personal.</p></details>
   <details class="q"><summary>¿Cómo accedo a la versión Pro?</summary><p>Al pagar recibes un correo con el acceso.</p></details>
   <p class="note" style="margin-top:28px;max-width:720px">Iremos añadiendo aquí las preguntas que nos haga la comunidad: si tienes una duda, seguro que alguien más la tiene. Escríbenos desde <a href="#contacto" style="color:var(--gold)">Contacto</a>.</p>
 </div></section>
 
-<section class="view" id="contacto" aria-label="Contacto"><div class="wrap">
-  <div class="head">
-    <h2>Contacto</h2>
-    <p>¿Dudas, ideas o quieres regalar el curso? Escríbenos.</p>
+<section class="view" id="contacto" aria-label="Contacto"><div class="wrap prow" style="align-items:start">
+  <div class="head" style="margin:0">
+    <h2>¿Quién está detrás?</h2>
+    <p>Soy Ángel, graduado en ADE. Me estoy preparando la certificación EFA de EFPA España, una de las más reconocidas del país para asesorar a otras personas sobre su dinero. El examen está previsto para marzo de 2027.</p>
+    <p>Creé este curso porque mucha gente de mi entorno no sabe invertir, y aprender lo básico cambia por completo tu futuro.</p>
   </div>
-  <a class="mail" href="mailto:travgelbusiness@gmail.com">travgelbusiness@gmail.com</a>
+  <div class="card" style="gap:18px">
+    <h3>Contacto</h3>
+    <p class="mute">¿Dudas, ideas o quieres regalar el curso? Escríbeme.</p>
+    <a class="mail" href="mailto:travgelbusiness@gmail.com">travgelbusiness@gmail.com</a>
+  </div>
 </div></section>
 
 </main>
