@@ -321,7 +321,7 @@ Para empezar, **nos gusta Trade Republic**:
 
 **Su punto débil: el *spread*.** Es la diferencia entre el precio al que puedes comprar y al que puedes vender en ese momento. En apps sencillas suele ser algo más alto que en brókers avanzados, sobre todo fuera del horario de bolsa. Para quien aporta poco a poco, compensa la comodidad.
 
-👉 **Abre tu cuenta con nuestro enlace: [ENLACE DE INVITACIÓN DE TRADE REPUBLIC]**
+👉 **Abre tu cuenta con nuestro enlace: [Únete a Trade Republic](https://refnocode.trade.re/vft9clb6)**
 
 <small>Es un enlace de invitación: si te registras con él, Akrasia Finanzas puede recibir una pequeña ventaja de Trade Republic, sin ningún coste para ti.</small>
 

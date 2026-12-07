@@ -70,7 +70,7 @@ Si tu bróker cobra 2 € por compra, cada mes pagas un **2 %** de lo que invier
 - **Sin custodia**; compras sueltas a 1 € por operación; el dinero sin invertir te da intereses.
 - **Su punto débil, el *spread*:** la diferencia entre el precio de compra y el de venta es algo más alta que en brókers avanzados, sobre todo fuera del horario de bolsa. Para quien aporta poco a poco, compensa la comodidad. Si haces compras sueltas, hazlas en horario de mercado.
 
-👉 **Abre tu cuenta con nuestro enlace: [ENLACE DE INVITACIÓN DE TRADE REPUBLIC]**
+👉 **Abre tu cuenta con nuestro enlace: [Únete a Trade Republic](https://refnocode.trade.re/vft9clb6)**
 
 <small>Es un enlace de invitación: si te registras con él, Akrasia Finanzas puede recibir una pequeña ventaja de Trade Republic, sin ningún coste para ti.</small>
 

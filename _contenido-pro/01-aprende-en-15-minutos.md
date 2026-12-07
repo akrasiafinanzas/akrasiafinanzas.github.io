@@ -114,7 +114,7 @@ Fíjate en que pongan **"Acc"** (acumulación): significa que los dividendos se 
 
 **Lo que tienes que saber:** como casi todas las apps sencillas, Trade Republic gana dinero en parte con el *spread* (la pequeña diferencia entre el precio de compra y el de venta). Es algo más alto que en brókers avanzados, sobre todo si compras fuera del horario de bolsa. Para quien empieza y aporta cada semana o cada mes, compensa la comodidad.
 
-👉 **Abre tu cuenta con nuestro enlace: [ENLACE DE INVITACIÓN DE TRADE REPUBLIC]**
+👉 **Abre tu cuenta con nuestro enlace: [Únete a Trade Republic](https://refnocode.trade.re/vft9clb6)**
 
 <small>Es un enlace de invitación: si te registras con él, Akrasia Finanzas puede recibir una pequeña ventaja de Trade Republic, sin ningún coste para ti.</small>
 
